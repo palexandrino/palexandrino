@@ -81,6 +81,11 @@ Information Security Analyst with 10+ years in IT, currently responsible for sec
 - Segurança desde o desenho: MFA, controle de acesso por perfil, segredos cifrados e trilha de auditoria.
 - Revisão de segurança do próprio código, com 15 achados corrigidos, e pipeline com SAST, SCA e varredura de segredos.
 
+## 🛠️ Em construção
+
+- 🤖 **Pentest automatizado com IA**, para ambientes autorizados: reconhecimento concluído; na fase de exploração, com os controles fora do modelo (allowlist de rede, bloqueio de comandos destrutivos, janela de teste, log de auditoria e aprovação humana antes de qualquer exploração)
+- ☁️ **Cloud Governance**: solução própria para avaliar postura de segurança, inventário e conformidade em nuvem, com coleta somente leitura e validação das correções por nova coleta
+
 ## 📚 Agora estudando
 
 - 🎓 **MBA em Segurança da Informação** (Descomplica)
@@ -89,12 +94,29 @@ Information Security Analyst with 10+ years in IT, currently responsible for sec
 
 ## 🏅 Certificações e formação
 
-| Certificações | Formação e cursos |
-| --- | --- |
-| Microsoft Certified: Azure Fundamentals (AZ-900) | MBA em Segurança da Informação, Descomplica (em andamento) |
-| Microsoft Certified: Azure AI Fundamentals (AI-900) | Bacharelado em Engenharia da Computação, Descomplica (CREA-RJ) |
-| Microsoft 365 Certified: Copilot and Agent Administration Fundamentals (AB-900) | FEBRABAN Cyber Academy 2026 (40 h) |
-| | Advanced Pentest, eSecurity (80 h) |
+<table>
+<tr>
+<th width="50%">Certificações</th>
+<th width="50%">Formação e cursos</th>
+</tr>
+<tr>
+<td valign="top">
+
+- Microsoft Certified: Azure Fundamentals (**AZ-900**)
+- Microsoft Certified: Azure AI Fundamentals (**AI-900**)
+- Microsoft 365 Certified: Copilot and Agent Administration Fundamentals (**AB-900**)
+
+</td>
+<td valign="top">
+
+- MBA em Segurança da Informação, Descomplica (em andamento)
+- Bacharelado em Engenharia da Computação, Descomplica (CREA-RJ)
+- FEBRABAN Cyber Academy, edições 2025 e 2026
+- Advanced Pentest, eSecurity (80 h)
+
+</td>
+</tr>
+</table>
 
 ## 📫 Contato
 
