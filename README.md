@@ -68,7 +68,7 @@ Information Security Analyst with 10+ years in IT, currently responsible for sec
 ![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos em destaque
 
 <a href="https://github.com/palexandrino/GRCWeb">
   <img src="https://raw.githubusercontent.com/palexandrino/GRCWeb/main/docs/banner.svg" alt="GRCWeb — Governança, Risco e Compliance" width="100%">
@@ -81,10 +81,23 @@ Information Security Analyst with 10+ years in IT, currently responsible for sec
 - Segurança desde o desenho: MFA, controle de acesso por perfil, segredos cifrados e trilha de auditoria.
 - Revisão de segurança do próprio código, com 15 achados corrigidos, e pipeline com SAST, SCA e varredura de segredos.
 
+<br>
+
+<a href="https://github.com/palexandrino/GovernorWeb">
+  <img src="https://raw.githubusercontent.com/palexandrino/GovernorWeb/main/docs/imagens/banner.svg" alt="GovernorWeb — Governança de identidade e postura de nuvem" width="100%">
+</a>
+
+**[GovernorWeb](https://github.com/palexandrino/GovernorWeb)** é uma plataforma open source de governança de identidade e postura de nuvem, **somente leitura**, para Microsoft (Entra ID, Azure e Microsoft 365) e Google Workspace. Em desenvolvimento: fundação de segurança entregue, conectores em construção.
+
+- **Identity 360:** a visão de uma pessoa entre Entra ID, Google Workspace e Active Directory, com a linha do tempo das ações dela.
+- **Contas órfãs:** pessoas desligadas ou inativas que ainda têm conta ativa.
+- **Somente leitura por desenho:** permissões de leitura, cliente HTTP com allowlist fechada e testes que exigem falha em qualquer tentativa de escrita.
+- **Multi-tenant** com isolamento por Row-Level Security, sem guardar segredos de cliente e com trilha de auditoria encadeada por hash.
+- Complementar ao GRCWeb: as métricas de identidade e nuvem vão virar evidência de controle.
+
 ## 🛠️ Em construção
 
 - 🤖 **Pentest automatizado com IA**, para ambientes autorizados: reconhecimento concluído; na fase de exploração, com os controles fora do modelo (allowlist de rede, bloqueio de comandos destrutivos, janela de teste, log de auditoria e aprovação humana antes de qualquer exploração)
-- ☁️ **Cloud Governance**: solução própria para avaliar postura de segurança, inventário e conformidade em nuvem, com coleta somente leitura e validação das correções por nova coleta
 
 ## 📚 Agora estudando
 
