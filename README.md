@@ -102,7 +102,8 @@ Information Security Analyst with 10+ years in IT, currently responsible for sec
 ## 📚 Agora estudando
 
 - 🎓 **MBA em Segurança da Informação** (Descomplica)
-- 🛡️ Preparação para a certificação **Microsoft SC-900**
+- 🛡️ Preparação para a certificação **Microsoft SC-900** (Security, Compliance, and Identity Fundamentals)
+- ☁️ Preparação para a certificação **Microsoft AZ-104** (Azure Administrator Associate)
 - 🧪 Laboratório de detecção com **Wazuh** no homelab, com regras mapeadas ao MITRE ATT&CK
 
 ## 🏅 Certificações e formação
